@@ -1,0 +1,9 @@
+build/
+.vscode/
+
+setup.sh
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
