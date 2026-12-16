@@ -5,8 +5,32 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-add_executable(board_game_suite   
+add_executable(board_game_suite
     main.cpp
+
+    application/game_application.cpp
+    application/game_factory.cpp
+
+    games/xo/xo_board.cpp
+    games/xo/xo_console_ui.cpp
+    games/xo/xo_session.cpp
+
+    games/numerical_tic_tac_toe/numerical_board.cpp
+    games/numerical_tic_tac_toe/numerical_session.cpp
+    games/numerical_tic_tac_toe/numerical_console_ui.cpp
+    games/numerical_tic_tac_toe/numerical_minimax_player.cpp
+
+    games/memory_tic_tac_toe/memory_board.cpp
+    games/memory_tic_tac_toe/memory_session.cpp
+    games/memory_tic_tac_toe/memory_console_ui.cpp
+
+    utility/int_handling.cpp
+    utility/io_handling.cpp
 )
 
-target_include_directories(board_game_suite PRIVATE ${CMAKE_SOURCE_DIR})
+target_include_directories(board_game_suite PRIVATE
+    ${CMAKE_SOURCE_DIR}/games/
+    ${CMAKE_SOURCE_DIR}/application/
+    ${CMAKE_SOURCE_DIR}/framework/
+    ${CMAKE_SOURCE_DIR}/utility/
+)
