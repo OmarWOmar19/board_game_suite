@@ -8,6 +8,8 @@ enum class game_type {
     INFINITY_XO = 4,
     XO_5X5 = 5,
     WORD = 6,
+    MISERE = 7,
+    DIAMOND = 8,
     EXIT
 };
 
