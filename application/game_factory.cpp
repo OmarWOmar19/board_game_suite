@@ -3,6 +3,8 @@
 #include "../games/numerical_tic_tac_toe/numerical_session.h"
 #include "../games/memory_tic_tac_toe/memory_session.h"
 #include "../games/infinity_tic_tac_toe/infinity_session.h"
+#include "../games/xo5_tic_tac_toe/xo5_session.h"
+#include "../games/word_tic_tac_toe/word_session.h"
 
 std::unique_ptr<game_session> game_factory::create_session(game_type type) {
 
@@ -19,6 +21,12 @@ std::unique_ptr<game_session> game_factory::create_session(game_type type) {
 
         case game_type::INFINITY_XO:
             return std::make_unique<infinity_session>();
+
+        case game_type::XO_5X5:
+            return std::make_unique<xo5_session>();
+
+        case game_type::WORD:
+            return std::make_unique<word_session>();
 
         case game_type::EXIT:
         default:

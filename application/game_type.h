@@ -6,6 +6,8 @@ enum class game_type {
     NUMERICAL = 2, 
     MEMORY = 3,
     INFINITY_XO = 4,
+    XO_5X5 = 5,
+    WORD = 6,
     EXIT
 };
 

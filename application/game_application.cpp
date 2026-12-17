@@ -13,13 +13,15 @@ void game_application::display_main_menu() {
     std::cout << " 2. Numerical Tic-Tac-Toe" << std::endl;
     std::cout << " 3. Memory Tic-Tac-Toe" << std::endl;
     std::cout << " 4. Infinity Tic-Tac-Toe" << std::endl;
+    std::cout << " 5. 5x5 Tic-Tac-Toe" << std::endl;
+    std::cout << " 6. Word Tic-Tac-Toe" << std::endl;
     std::cout << "========================================================\n";
 
 }
 
 game_type game_application::get_user_choice() {
 
-    int choice = read_choice("Enter a choice: ", "Invalid Option!", 1, 4);
+    int choice = read_choice("Enter a choice: ", "Invalid Option!", 1, 5);
     return static_cast<game_type>(choice);
 
 }

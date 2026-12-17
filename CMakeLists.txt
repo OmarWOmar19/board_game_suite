@@ -25,6 +25,16 @@ add_executable(board_game_suite
     games/infinity_tic_tac_toe/infinity_console_ui.cpp
     games/infinity_tic_tac_toe/infinity_minimax_player.cpp
 
+    games/xo5_tic_tac_toe/xo5_board.cpp
+    games/xo5_tic_tac_toe/xo5_session.cpp
+    games/xo5_tic_tac_toe/xo5_console_ui.cpp
+    games/xo5_tic_tac_toe/xo5_minimax_player.cpp
+
+    games/word_tic_tac_toe/word_board.cpp
+    games/word_tic_tac_toe/word_session.cpp
+    games/word_tic_tac_toe/word_console_ui.cpp
+    games/word_tic_tac_toe/word_minimax_player.cpp
+
     games/memory_tic_tac_toe/memory_board.cpp
     games/memory_tic_tac_toe/memory_session.cpp
     games/memory_tic_tac_toe/memory_console_ui.cpp
