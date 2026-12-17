@@ -21,7 +21,7 @@ void game_application::display_main_menu() {
 
 game_type game_application::get_user_choice() {
 
-    int choice = read_choice("Enter a choice: ", "Invalid Option!", 1, 5);
+    int choice = read_choice("Enter a choice: ", "Invalid Option!", 1, 6);
     return static_cast<game_type>(choice);
 
 }
