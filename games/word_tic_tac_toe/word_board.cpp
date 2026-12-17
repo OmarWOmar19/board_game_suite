@@ -5,18 +5,27 @@
 
 word_board::word_board() : bgf::Board<char>(3, 3, ' ') {
 
-    std::ifstream file("dic.txt");
-    std::string word;
+    // Look for dic.txt in the working folder and in a few folders above it.
+    const char* paths[] = {"dic.txt", "../dic.txt", "../../dic.txt", "../../../dic.txt"};
 
-    while (file >> word) {
+    for (const char* path : paths) {
 
-        if (word.size() != 3) continue;
+        std::ifstream file(path);
+        std::string word;
 
-        for (char& c : word) {
-            c = static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
+        while (file >> word) {
+
+            if (word.size() != 3) continue;
+
+            for (char& c : word) {
+                c = static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
+            }
+
+            dictionary.insert(word);
+
         }
 
-        dictionary.insert(word);
+        if (!dictionary.empty()) break;
 
     }
 

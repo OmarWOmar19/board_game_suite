@@ -1,3 +1,6 @@
+#include <filesystem>
+#include <iostream>
+
 #include "word_session.h"
 
 bool word_session::setup() {
@@ -8,6 +11,8 @@ bool word_session::setup() {
 
     if (!board->dictionary_loaded()) {
         last_error = "Could not read dic.txt (it must be next to the program).";
+        std::cout << last_error << "\n";
+        std::cout << "The program is looking in: " << std::filesystem::current_path().string() << "\n";
         return false;
     }
 
