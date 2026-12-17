@@ -20,6 +20,11 @@ add_executable(board_game_suite
     games/numerical_tic_tac_toe/numerical_console_ui.cpp
     games/numerical_tic_tac_toe/numerical_minimax_player.cpp
 
+    games/infinity_tic_tac_toe/infinity_board.cpp
+    games/infinity_tic_tac_toe/infinity_session.cpp
+    games/infinity_tic_tac_toe/infinity_console_ui.cpp
+    games/infinity_tic_tac_toe/infinity_minimax_player.cpp
+
     games/memory_tic_tac_toe/memory_board.cpp
     games/memory_tic_tac_toe/memory_session.cpp
     games/memory_tic_tac_toe/memory_console_ui.cpp
