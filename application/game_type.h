@@ -5,7 +5,8 @@ enum class game_type {
     XO = 1,
     NUMERICAL = 2, 
     MEMORY = 3,
-    EXIT = 4
+    INFINITY_XO = 4,
+    EXIT
 };
 
 #endif
