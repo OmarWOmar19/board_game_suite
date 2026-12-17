@@ -25,6 +25,11 @@ add_executable(board_game_suite
     games/infinity_tic_tac_toe/infinity_console_ui.cpp
     games/infinity_tic_tac_toe/infinity_minimax_player.cpp
 
+    games/xo4_tic_tac_toe/xo4_board.cpp
+    games/xo4_tic_tac_toe/xo4_session.cpp
+    games/xo4_tic_tac_toe/xo4_console_ui.cpp
+    games/xo4_tic_tac_toe/xo4_minimax_player.cpp
+
     games/xo5_tic_tac_toe/xo5_board.cpp
     games/xo5_tic_tac_toe/xo5_session.cpp
     games/xo5_tic_tac_toe/xo5_console_ui.cpp
@@ -34,6 +39,16 @@ add_executable(board_game_suite
     games/word_tic_tac_toe/word_session.cpp
     games/word_tic_tac_toe/word_console_ui.cpp
     games/word_tic_tac_toe/word_minimax_player.cpp
+
+    games/misere_tic_tac_toe/misere_board.cpp
+    games/misere_tic_tac_toe/misere_session.cpp
+    games/misere_tic_tac_toe/misere_console_ui.cpp
+    games/misere_tic_tac_toe/misere_minimax_player.cpp
+
+    games/diamond_tic_tac_toe/diamond_board.cpp
+    games/diamond_tic_tac_toe/diamond_session.cpp
+    games/diamond_tic_tac_toe/diamond_console_ui.cpp
+    games/diamond_tic_tac_toe/diamond_minimax_player.cpp
 
     games/memory_tic_tac_toe/memory_board.cpp
     games/memory_tic_tac_toe/memory_session.cpp

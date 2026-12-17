@@ -10,6 +10,7 @@ enum class game_type {
     WORD = 6,
     MISERE = 7,
     DIAMOND = 8,
+    XO_4X4 = 9,
     EXIT
 };
 
