@@ -1,0 +1,23 @@
+// File with team details and who did which part of the code
+SECTION:       S05
+ 
+ZIP_FILE:      CS213_A3_S05_20250444_20250503_20250315_20250538.zip
+ 
+ID1:           20250444
+NAME1:         Omar Wael Omar Abd Al-Latif
+FILES1:        game_application.h, game_application.cpp, int_handling.h, int_handling.cpp, numerical_console_ui.h, numerical_console_ui.cpp, memory_console_ui.h, memory_console_ui.cpp, infinity_console_ui.h, infinity_console_ui.cpp, tic_tac_toe_5x5_board.h, tic_tac_toe_5x5_board.cpp, tic_tac_toe_5x5_console_ui.h, tic_tac_toe_5x5_console_ui.cpp, tic_tac_toe_5x5_session.h, tic_tac_toe_5x5_session.cpp, tic_tac_toe_5x5_minimax_player.h, tic_tac_toe_5x5_minimax_player.cpp, word_tic_tac_toe_board.h, word_tic_tac_toe_board.cpp, word_tic_tac_toe_console_ui.h, word_tic_tac_toe_console_ui.cpp, word_tic_tac_toe_session.h, word_tic_tac_toe_session.cpp, word_tic_tac_toe_minimax_player.h, word_tic_tac_toe_minimax_player.cpp, dic.txt
+ 
+ID2:           20250503
+NAME2:         Kirolos Nabil Ataa Allah
+FILES2:        game_factory.h, game_factory.cpp, memory_session.h, memory_session.cpp, numerical_session.h, numerical_session.cpp, main.cpp, infinity_session.h, infinity_session.cpp, misere_board.h, misere_board.cpp, misere_console_ui.h, misere_console_ui.cpp, misere_session.h, misere_session.cpp, misere_minimax_player.h, misere_minimax_player.cpp, diamond_board.h, diamond_board.cpp, diamond_console_ui.h, diamond_console_ui.cpp, diamond_session.h, diamond_session.cpp, diamond_minimax_player.h, diamond_minimax_player.cpp
+ 
+ID3:           20250315
+NAME3:         Seif Sabry Abd Al-Salam
+FILES3:        game_session.h, game_type.h, numerical_minimax_player.h, numerical_minimax_player.cpp, infinity_minimax_player.h, infinity_minimax_player.cpp, sus_board.h, sus_board.cpp, sus_console_ui.h, sus_console_ui.cpp, sus_session.h, sus_session.cpp, sus_minimax_player.h, sus_minimax_player.cpp, four_in_a_row_board.h, four_in_a_row_board.cpp, four_in_a_row_console_ui.h, four_in_a_row_console_ui.cpp, four_in_a_row_session.h, four_in_a_row_session.cpp, four_in_a_row_minimax_player.h, four_in_a_row_minimax_player.cpp
+ 
+ID4:           20250538
+NAME4:         Mohamed Ahmed Mohamed Mostafa
+FILES4:        memory_board.h, memory_board.cpp, numerical_board.h, numerical_board.cpp, io_handling.h, io_handling.cpp, CMakeLists.txt, infinity_board.h, infinity_board.cpp, tic_tac_toe_4x4_board.h, tic_tac_toe_4x4_board.cpp, tic_tac_toe_4x4_console_ui.h, tic_tac_toe_4x4_console_ui.cpp, tic_tac_toe_4x4_session.h, tic_tac_toe_4x4_session.cpp, tic_tac_toe_4x4_minimax_player.h, tic_tac_toe_4x4_minimax_player.cpp, pyramid_tic_tac_toe_board.h, pyramid_tic_tac_toe_board.cpp, pyramid_tic_tac_toe_console_ui.h, pyramid_tic_tac_toe_console_ui.cpp, pyramid_tic_tac_toe_session.h, pyramid_tic_tac_toe_session.cpp, pyramid_tic_tac_toe_minimax_player.h, pyramid_tic_tac_toe_minimax_player.cpp
+ 
+GITHUB  : https://github.com/OmarWOmar19/board_game_suite
+VIDEO   : https://drive.google.com/file/d/1eEvxz4L0R1mAzGjbHt7EOiSxthT-f6lT/view?usp=drive_link
