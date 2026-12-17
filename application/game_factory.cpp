@@ -8,6 +8,7 @@
 #include "../games/misere_tic_tac_toe/misere_session.h"
 #include "../games/diamond_tic_tac_toe/diamond_session.h"
 #include "../games/xo4_tic_tac_toe/xo4_session.h"
+#include "../games/pyramid_tic_tac_toe/pyramid_session.h"
 
 std::unique_ptr<game_session> game_factory::create_session(game_type type) {
 
@@ -39,6 +40,9 @@ std::unique_ptr<game_session> game_factory::create_session(game_type type) {
 
         case game_type::XO_4X4:
             return std::make_unique<xo4_session>();
+
+        case game_type::PYRAMID:
+            return std::make_unique<pyramid_session>();
 
         case game_type::EXIT:
         default:

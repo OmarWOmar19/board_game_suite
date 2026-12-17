@@ -11,6 +11,9 @@ enum class game_type {
     MISERE = 7,
     DIAMOND = 8,
     XO_4X4 = 9,
+    PYRAMID = 10,
+    SUS = 11,
+    FOUR_IN_A_ROW = 12,
     EXIT
 };
 

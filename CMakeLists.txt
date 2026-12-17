@@ -53,6 +53,11 @@ add_executable(board_game_suite
     games/memory_tic_tac_toe/memory_board.cpp
     games/memory_tic_tac_toe/memory_session.cpp
     games/memory_tic_tac_toe/memory_console_ui.cpp
+    
+    games/pyramid_tic_tac_toe/pyramid_board.cpp
+    games/pyramid_tic_tac_toe/pyramid_session.cpp
+    games/pyramid_tic_tac_toe/pyramid_console_ui.cpp
+    games/pyramid_tic_tac_toe/pyramid_minimax_player.cpp
 
     utility/int_handling.cpp
     utility/io_handling.cpp
