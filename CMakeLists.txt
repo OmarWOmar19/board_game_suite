@@ -59,6 +59,16 @@ add_executable(board_game_suite
     games/pyramid_tic_tac_toe/pyramid_console_ui.cpp
     games/pyramid_tic_tac_toe/pyramid_minimax_player.cpp
 
+    games/sus_tic_tac_toe/sus_board.cpp
+    games/sus_tic_tac_toe/sus_session.cpp
+    games/sus_tic_tac_toe/sus_console_ui.cpp
+    games/sus_tic_tac_toe/sus_minimax_player.cpp
+
+    games/four_in_a_row/four_board.cpp
+    games/four_in_a_row/four_session.cpp
+    games/four_in_a_row/four_console_ui.cpp
+    games/four_in_a_row/four_minimax_player.cpp
+
     utility/int_handling.cpp
     utility/io_handling.cpp
 )
